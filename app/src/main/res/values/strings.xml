@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">SOS Rescue</string>
+    <string name="accessibility_service_description">Allows SOS Rescue to trigger emergency SOS when Volume Up is pressed 3 times quickly — even when phone is locked. No screen content is read or monitored.</string>
+</resources>

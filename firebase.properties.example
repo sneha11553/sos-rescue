@@ -1,0 +1,9 @@
+# Copy this file to firebase.properties and fill in values from your Firebase project.
+# Firebase Console > Project settings > General > Your apps (Android app)
+apiKey=YOUR_WEB_API_KEY
+appId=YOUR_ANDROID_APP_ID
+projectId=YOUR_FIREBASE_PROJECT_ID
+# Realtime Database > Data page (for example https://PROJECT-default-rtdb.firebaseio.com)
+databaseUrl=YOUR_REALTIME_DATABASE_URL
+# Firebase Hosting URL after deployment (for example https://PROJECT.web.app/track.html)
+trackingBaseUrl=https://YOUR_PROJECT.web.app/track.html
